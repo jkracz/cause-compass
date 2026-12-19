@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "cheerio": "^1.2.0",
-    "playwright": "1.66.0"
+    "playwright": "1.66.1"
   },
   "devDependencies": {
     "@cause/eslint-config": "workspace:*",
@@ -23,6 +23,6 @@
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "tsx": "^4.23.16",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
