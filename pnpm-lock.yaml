@@ -285,8 +285,8 @@ importers:
         specifier: ^1.52.0
         version: 1.52.0(react@19.3.1)
       openai:
-        specifier: ^7.79.0
-        version: 7.79.0(undici@7.26.0)(ws@8.23.1)(zod@4.6.7)
+        specifier: ^7.80.0
+        version: 7.80.0(undici@7.26.0)(ws@8.23.1)(zod@4.6.7)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -3736,8 +3736,8 @@ packages:
   one-time@1.0.0:
     resolution: {integrity: sha512-5DXOiRKwuSEcQ/l0kGCF6Q3jcADFv5tSmRaJck/OqkVFcOzutB134KRSfF0xDrL39MNnqxbHBbUUcjZIhTgb2g==}
 
-  openai@7.79.0:
-    resolution: {integrity: sha512-7xnV6rv/rJjkCcC2KfMWVWAbsDP3n0nWm3z7AtJuigaCYBevxvTtQt5l/G+PC18hbG5fUVl3G/tHActX2SFpFA==}
+  openai@7.80.0:
+    resolution: {integrity: sha512-rC8hHxlGzmoMkXXA9W+2yGTvUev4tc4BxdFJA5y7Lv0PSP3r/4Smdok/acY2qD9W4kGMjteNaQzBIDHxLBkuUg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -7664,7 +7664,7 @@ snapshots:
     dependencies:
       fn.name: 1.1.0
 
-  openai@7.79.0(undici@7.26.0)(ws@8.23.1)(zod@4.6.7):
+  openai@7.80.0(undici@7.26.0)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       undici: 7.26.0
       ws: 8.23.1
