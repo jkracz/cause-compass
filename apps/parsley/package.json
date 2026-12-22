@@ -25,14 +25,14 @@
   },
   "homepage": "https://github.com/CauseCompass/np-data-parser#readme",
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.3.261",
+    "@anthropic-ai/claude-agent-sdk": "^0.3.355",
     "@cause/backend": "workspace:*",
     "@cause/lib": "workspace:*",
-    "@openai/codex-sdk": "^0.153.3",
+    "@openai/codex-sdk": "^0.179.0",
     "convex": "^1.52.0",
     "csv-parse": "^7.0.3",
-    "dotenv": "^17.4.2",
-    "ollama": "^0.6.3",
+    "dotenv": "^18.0.10",
+    "ollama": "^0.6.4",
     "slugify": "^1.6.9",
     "title-case": "^4.3.2",
     "winston": "^3.19.0",
@@ -46,8 +46,8 @@
     "@types/node": "^26.6.12",
     "@types/yargs": "^17.0.35",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "tsx": "^4.23.16",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   }
 }

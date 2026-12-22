@@ -1,5 +1,8 @@
 /**
  * Aggregate definitions for pipeline health and crawl queue metrics.
+ *
+ * `name: undefined` keeps each aggregate on its existing data. Setting a name
+ * would start an empty aggregate that needs a backfill.
  */
 
 import { TableAggregate } from "@convex-dev/aggregate";
@@ -13,6 +16,7 @@ export const orgStageAggregate = new TableAggregate<{
   TableName: "organizations";
   Namespace: string;
 }>(components.aggregate, {
+  name: undefined,
   sortKey: (doc) => doc.updatedAt ?? 0,
   namespace: (doc) => doc.enrichmentStage,
 });
@@ -23,6 +27,7 @@ export const orgNteeMajorAggregate = new TableAggregate<{
   TableName: "organizations";
   Namespace: string;
 }>(components.orgNteeMajorAggregate, {
+  name: undefined,
   sortKey: (doc) => doc.updatedAt ?? 0,
   namespace: (doc) => getNteeMajorNamespace(doc.nteeMajor),
 });
@@ -33,6 +38,7 @@ export const crawlQueueStatusAggregate = new TableAggregate<{
   TableName: "crawlQueue";
   Namespace: string;
 }>(components.queueStatsAggregate, {
+  name: undefined,
   sortKey: (doc) => doc.createdAt,
   namespace: (doc) => getCrawlQueueStatusNamespace(doc.queueType, doc.status),
 });
