@@ -1,8 +1,8 @@
 # Keep this Playwright image tag aligned with apps/scraper/package.json.
 FROM mcr.microsoft.com/playwright:v1.66.1-jammy
 
-# Install pnpm
-RUN corepack enable && corepack prepare pnpm@12.30.1 --activate
+# Install pnpm with npm: this image ships Node 26, which no longer bundles corepack.
+RUN npm install -g pnpm@12.30.1
 
 WORKDIR /app
 
