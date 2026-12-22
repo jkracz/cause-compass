@@ -1,7 +1,7 @@
 FROM node:22.24.0-slim AS base
 
 # Install pnpm
-RUN corepack enable && corepack prepare pnpm@10.28.1 --activate
+RUN corepack enable && corepack prepare pnpm@12.30.1 --activate
 
 WORKDIR /app
 
@@ -25,7 +25,7 @@ RUN pnpm --filter @cause/scraper run build
 # --- Production stage ---
 FROM node:22.24.0-slim AS production
 
-RUN corepack enable && corepack prepare pnpm@10.28.1 --activate
+RUN corepack enable && corepack prepare pnpm@12.30.1 --activate
 
 WORKDIR /app
 LABEL org.opencontainers.image.source="https://github.com/jkracz/cause-compass"

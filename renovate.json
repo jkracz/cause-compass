@@ -9,9 +9,9 @@
   "prConcurrentLimit": 10,
   "packageRules": [
     {
-      "description": "Keep Better Auth on 1.6 until @convex-dev/better-auth supports 1.7",
+      "description": "Keep Better Auth on 1.7 until @convex-dev/better-auth supports 1.8",
       "matchPackageNames": ["better-auth"],
-      "allowedVersions": "<1.7.0"
+      "allowedVersions": "<1.8.0"
     },
     {
       "description": "Wait for npm packages to pass pnpm's release-age gate",

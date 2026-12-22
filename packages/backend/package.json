@@ -12,11 +12,11 @@
   "license": "ISC",
   "dependencies": {
     "@cause/lib": "workspace:*",
-    "@convex-dev/aggregate": "^0.3.1",
-    "@convex-dev/better-auth": "^0.12.5",
-    "@convex-dev/migrations": "^0.3.6",
-    "@convex-dev/workflow": "^0.4.6",
-    "better-auth": "~1.6.35",
+    "@convex-dev/aggregate": "^0.4.1",
+    "@convex-dev/better-auth": "^0.13.1",
+    "@convex-dev/migrations": "^0.3.9",
+    "@convex-dev/workflow": "^0.5.1",
+    "better-auth": "~1.7.31",
     "convex": "^1.52.0",
     "openai": "^7.80.0",
     "zod": "^4.6.7"
